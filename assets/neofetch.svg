@@ -15,6 +15,6 @@
 <text x="24" y="168" xml:space="preserve" class="mono"><tspan fill="#cba6f7" font-weight="600">██║  ██║██████╔╝  </tspan><tspan fill="#89b4fa" font-weight="600">OS       </tspan><tspan fill="#cdd6f4">macOS</tspan></text>
 <text x="24" y="190" xml:space="preserve" class="mono"><tspan fill="#cba6f7" font-weight="600">╚═╝  ╚═╝╚═════╝   </tspan><tspan fill="#89b4fa" font-weight="600">Shell    </tspan><tspan fill="#cdd6f4">zsh</tspan></text>
 <text x="24" y="212" xml:space="preserve" class="mono"><tspan fill="#cba6f7" font-weight="600">                  </tspan><tspan fill="#89b4fa" font-weight="600">Editor   </tspan><tspan fill="#cdd6f4">Claude Code</tspan></text>
-<text x="24" y="234" xml:space="preserve" class="mono"><tspan fill="#cba6f7" font-weight="600">                  </tspan><tspan fill="#89b4fa" font-weight="600">Uptime   </tspan><tspan fill="#a6e3a1">13 years in production</tspan></text>
+<text x="24" y="234" xml:space="preserve" class="mono"><tspan fill="#cba6f7" font-weight="600">                  </tspan><tspan fill="#89b4fa" font-weight="600">Uptime   </tspan><tspan fill="#a6e3a1">14 years in production</tspan></text>
 
 </svg>
